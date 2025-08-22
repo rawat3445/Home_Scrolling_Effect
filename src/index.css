@@ -1,0 +1,5 @@
+@import "tailwindcss";
+.grid>div {
+grid-row-start: var(--r);
+grid-column-start: var(--c);
+}
